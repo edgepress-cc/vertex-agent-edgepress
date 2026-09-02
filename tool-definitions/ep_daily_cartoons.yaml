@@ -1,0 +1,17 @@
+# Vertex AI Agent Builder tool definition for EdgePress: daily-cartoons
+# See https://cloud.google.com/vertex-ai/docs/agent-builder/tools
+displayName: ep_daily-cartoons
+description: |
+  CRUD daily cartoons.
+  Base URL: https://{{EDGEPRESS_TENANT}}/api/v1
+  Auth: Bearer {{EDGEPRESS_TOKEN}}
+  Full OpenAPI spec: https://api-docs.edgepress.cc/openapi.json
+openApiSpec:
+  authentication:
+    authType: API_KEY_AUTH
+    apiKey:
+      name: Authorization
+      httpElementLocation: HTTP_HEADER
+      prefix: "Bearer "
+      keyValue: "{{EDGEPRESS_TOKEN}}"
+  server: https://{{EDGEPRESS_TENANT}}/api/v1
