@@ -1,13 +1,13 @@
 # vertex-agent-edgepress
 
-Vertex AI Agent Builder tool definitions for EdgePress. Ten tools (one per domain — posts, pages, media, categories, tags, users, podcasts, daily-cartoons, settings, api-tokens), each hitting your tenant's `/api/v1`.
+Vertex AI Agent Builder tool definitions for Aspary. Ten tools (one per domain — posts, pages, media, categories, tags, users, podcasts, daily-cartoons, settings, api-tokens), each hitting your tenant's `/api/v1`.
 
 ## Prereqs
 
 - `gcloud` installed + authenticated (`gcloud auth login`)
 - A Vertex AI Agent Builder project with an agent already created (get its ID from the console)
 - Environment:
-  - `EDGEPRESS_TENANT` — tenant hostname, e.g. `blog.edgepress.cc`
+  - `EDGEPRESS_TENANT` — tenant hostname, e.g. `blog.aspary.com`
   - `EDGEPRESS_TOKEN` — personal access token starting with `epat_`
   - `GCP_PROJECT_ID` — your GCP project id
   - `GCP_LOCATION` — Vertex region (default `us-central1`)
@@ -28,4 +28,4 @@ Re-fetch the OpenAPI spec, edit any tool YAMLs whose paths/schemas shifted, re-r
 ## Related
 
 - [`edgepress-cc/gemini-sdk-edgepress`](https://github.com/edgepress-cc/gemini-sdk-edgepress) — for programmatic Gemini API use, not Vertex agents
-- [EdgePress API reference](https://api-docs.edgepress.cc)
+- [Aspary API reference](https://api-docs.aspary.com)

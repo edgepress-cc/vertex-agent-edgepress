@@ -1,11 +1,11 @@
-# Vertex AI Agent Builder tool definition for EdgePress: media
+# Vertex AI Agent Builder tool definition for Aspary: media
 # See https://cloud.google.com/vertex-ai/docs/agent-builder/tools
 displayName: ep_media
 description: |
   Upload, list, delete media files.
   Base URL: https://{{EDGEPRESS_TENANT}}/api/v1
   Auth: Bearer {{EDGEPRESS_TOKEN}}
-  Full OpenAPI spec: https://api-docs.edgepress.cc/openapi.json
+  Full OpenAPI spec: https://api-docs.aspary.com/openapi.json
 openApiSpec:
   authentication:
     authType: API_KEY_AUTH

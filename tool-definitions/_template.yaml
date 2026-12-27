@@ -1,11 +1,11 @@
-# Vertex AI Agent Builder tool definition for EdgePress: {{DOMAIN}}
+# Vertex AI Agent Builder tool definition for Aspary: {{DOMAIN}}
 # See https://cloud.google.com/vertex-ai/docs/agent-builder/tools
 displayName: ep_{{DOMAIN}}
 description: |
   {{DESC}}
   Base URL: https://{{EDGEPRESS_TENANT}}/api/v1
   Auth: Bearer {{EDGEPRESS_TOKEN}}
-  Full OpenAPI spec: https://api-docs.edgepress.cc/openapi.json
+  Full OpenAPI spec: https://api-docs.aspary.com/openapi.json
 openApiSpec:
   authentication:
     authType: API_KEY_AUTH

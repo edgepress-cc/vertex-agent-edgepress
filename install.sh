@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Publish EdgePress tool definitions to a Vertex AI Agent Builder project.
+# Publish Aspary tool definitions to a Vertex AI Agent Builder project.
 # Requires: gcloud, env vars EDGEPRESS_TENANT, EDGEPRESS_TOKEN, GCP_PROJECT_ID, GCP_LOCATION (default us-central1), GCP_AGENT_ID.
 set -euo pipefail
 
-: "${EDGEPRESS_TENANT:?EDGEPRESS_TENANT env var required (e.g. blog.edgepress.cc)}"
+: "${EDGEPRESS_TENANT:?EDGEPRESS_TENANT env var required (e.g. blog.aspary.com)}"
 : "${EDGEPRESS_TOKEN:?EDGEPRESS_TOKEN env var required (starts with epat_)}"
 : "${GCP_PROJECT_ID:?GCP_PROJECT_ID env var required}"
 : "${GCP_AGENT_ID:?GCP_AGENT_ID env var required (Vertex Agent Builder agent id)}"
